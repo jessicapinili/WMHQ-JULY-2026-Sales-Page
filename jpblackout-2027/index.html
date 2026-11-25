@@ -973,6 +973,24 @@ form.wl { margin-top: 32px; display: grid; gap: 12px; }
 }
 @media (prefers-reduced-motion: reduce) { .pgal-dots i { transition: none; } }
 </style>
+
+<style id="spots-taken">
+/* two of the five spot dots are gone */
+.dots i.taken {
+  background: rgba(255,233,168,0.22) !important;
+  box-shadow: none !important;
+  position: relative;
+}
+.dots i.taken::after {
+  content: '';
+  position: absolute;
+  left: 50%; top: 50%;
+  width: 12px; height: 1.5px;
+  background: rgba(255,233,168,0.55);
+  transform: translate(-50%,-50%) rotate(-45deg);
+  border-radius: 2px;
+}
+</style>
 </head>
 <body class="jp-locked">
 
@@ -984,7 +1002,7 @@ form.wl { margin-top: 32px; display: grid; gap: 12px; }
       <span class="row pk">Blackout<span class="redact" aria-hidden="true"></span></span>
       <span class="row">Package<span class="redact" aria-hidden="true"></span></span>
     </h1>
-    <p class="lead">This page is for waitlisters only. <strong>Enter your access code</strong> to see the package and claim one of the 5 spots.</p>
+    <p class="lead">This page is for waitlisters only. <strong>Enter your access code</strong> to see the package and claim one of the last 3 spots.</p>
 
     <form class="code" id="codeForm" autocomplete="off">
       <input type="password" id="code" placeholder="Enter your access code" aria-label="Access code" autocapitalize="none" autocorrect="off" autocomplete="off" spellcheck="false" enterkeyhint="go">
@@ -1001,7 +1019,7 @@ form.wl { margin-top: 32px; display: grid; gap: 12px; }
 <section class="wait" id="waitlist">
   <div class="wrap">
     <h2>No access code?<br>You must <span class="hl">join the waitlist</span>.</h2>
-    <p class="sub">Only 5 spots, and only waitlisters get access. Doors open <strong>20 November</strong> and close <strong>1 December</strong>. Your code lands in your inbox the moment they&nbsp;open.</p>
+    <p class="sub">Only 3 spots left, and only waitlisters get access. Doors open <strong>20 November</strong> and close <strong>1 December</strong>. Your code lands in your inbox the moment they&nbsp;open.</p>
 
     <form class="wl" id="wlForm" novalidate>
       <div class="row2">
@@ -1029,7 +1047,7 @@ form.wl { margin-top: 32px; display: grid; gap: 12px; }
 
     <div class="thanks">
       <h3>You are on the list.</h3>
-      <p>Watch your inbox on 20 November. Your access code comes to this email address, and the 5 spots go to waitlisters first.</p>
+      <p>Watch your inbox on 20 November. Your access code comes to this email address, and the remaining spots go to waitlisters first.</p>
     </div>
   </div>
 </section>
@@ -1038,7 +1056,7 @@ form.wl { margin-top: 32px; display: grid; gap: 12px; }
 <nav class="nav" aria-label="Offer countdown">
   <div class="wrap nav-inner">
     <p class="nav-cd"><span id="navLabel">Doors open in</span> <b id="n-d">00</b><small>d</small> <b id="n-h">00</b><small>h</small> <b id="n-m">00</b><small>m</small> <b id="n-s">00</b><small>s</small></p>
-    <p class="nav-spots">5 spots only</p>
+    <p class="nav-spots">3 spots left</p>
     <a href="#options" class="nav-cta">Claim my spot</a>
   </div>
 </nav>
@@ -1199,7 +1217,7 @@ form.wl { margin-top: 32px; display: grid; gap: 12px; }
     <article class="card-main">
       <div class="card-frame">
         <div class="card-left">
-          <div class="card-top"><p class="card-serial"><span class="dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><em>5 spots <span class="pu">only<svg viewBox="0 0 100 12" preserveAspectRatio="none" aria-hidden="true"><path d="M2 7 C 20 3, 38 10, 55 6 S 88 4, 98 8"/></svg></span></em></p></div>
+          <div class="card-top"><p class="card-serial"><span class="dots" aria-hidden="true"><i class="taken"></i><i class="taken"></i><i></i><i></i><i></i></span><em>3 spots <span class="pu">left<svg viewBox="0 0 100 12" preserveAspectRatio="none" aria-hidden="true"><path d="M2 7 C 20 3, 38 10, 55 6 S 88 4, 98 8"/></svg></span></em></p></div>
           <p class="card-name">The JP<br>Blackout Package</p>
           <div class="card-price"><b id="bPrice" data-aud="5000">$5,000</b><span id="bTerm">paid in full</span></div>
           <p class="card-save" id="bSave">Save $3,384 on the full stack</p>
@@ -1328,7 +1346,7 @@ form.wl { margin-top: 32px; display: grid; gap: 12px; }
 <section class="final">
   <div class="wrap">
     <h2>Lights out<br>on <span class="pinks">1 December.</span></h2>
-    <p><strong class="hl-dark">5 spots only. Nine days. Once a year.</strong> If you want next year with me in your corner, this is the way in.</p>
+    <p><strong class="hl-dark">3 spots left. Once a year.</strong> If you want next year with me in your corner, this is the way in.</p>
     <a href="#options" class="btn-primary btn-dotted jiggle">Claim my spot</a>
   </div>
 </section>

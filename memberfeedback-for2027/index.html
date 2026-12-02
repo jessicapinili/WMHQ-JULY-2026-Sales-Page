@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Woman Mastery HQ™ | Shape 2027 With Me</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1200253916991669');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1200253916991669&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+<style>
+:root {
+  --dark-red:#270707; --deep-red:#660810; --mid-red:#4B0000; --bright-red:#8D0004;
+  --blush:#F2C6D0; --stone:#f1ebeb; --off-white:#f2f2f2; --white:#ffffff;
+  --ink:#1a0a0a; --ink-light:#3d1a1a; --muted:#7a5a5a;
+  --border:rgba(102,8,16,0.15); --border-strong:rgba(102,8,16,0.3);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'DM Sans',sans-serif;background:var(--off-white);color:var(--ink);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+
+/* Hero */
+.hero{background:var(--dark-red);position:relative;overflow:hidden;padding:80px 24px 110px;text-align:center}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(241,235,235,0.04) 1px,transparent 1px),linear-gradient(90deg,rgba(241,235,235,0.04) 1px,transparent 1px);background-size:48px 48px;pointer-events:none}
+.hero-inner{position:relative;max-width:760px;margin:0 auto}
+.eyebrow-pill{display:inline-block;font-size:11px;font-weight:700;letter-spacing:0.2em;text-transform:uppercase;color:rgba(241,235,235,0.6);border:1px solid rgba(241,235,235,0.2);border-radius:100px;padding:8px 18px;margin-bottom:28px}
+.hero h1{font-size:clamp(36px,5vw,64px);font-weight:800;line-height:1.08;letter-spacing:-0.02em;color:var(--stone);margin-bottom:22px}
+.hero h1 em{font-style:normal;color:var(--blush)}
+.hero p{font-size:clamp(16px,2vw,19px);color:rgba(241,235,235,0.72);max-width:620px;margin:0 auto 34px;line-height:1.65}
+.btn-primary{display:inline-block;padding:18px 44px;background:var(--stone);color:var(--dark-red);font-family:inherit;font-size:14px;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;border:none;border-radius:100px;cursor:pointer;text-decoration:none;transition:background .2s}
+.btn-primary:hover{background:#fff}
+.hero-notes{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:28px}
+.hero-notes span{font-size:12px;font-weight:600;letter-spacing:0.06em;color:var(--blush);background:rgba(242,198,208,0.1);border:1px solid rgba(242,198,208,0.25);border-radius:100px;padding:6px 14px}
+
+/* Form */
+.form-wrap{max-width:720px;margin:-44px auto 80px;padding:0 20px;position:relative}
+.card{background:var(--white);border:3px solid var(--blush);border-radius:24px;padding:44px 40px;box-shadow:0 30px 70px rgba(39,7,7,0.22),0 8px 20px rgba(39,7,7,0.12)}
+.card-top{display:flex;justify-content:flex-end;margin-bottom:18px}
+.time-pill{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;color:var(--deep-red);background:rgba(242,198,208,0.45);border-radius:100px;padding:7px 14px}
+.time-pill svg{width:16px;height:16px}
+.q.missing .q-title{color:var(--bright-red)}
+.q.missing textarea,.q.missing .rating label,.q.missing .chips label{border-color:var(--bright-red)}
+.q-req{display:none;font-size:13px;font-weight:600;color:var(--bright-red);margin-top:8px}
+.q.missing .q-req{display:block}
+.sticky-progress{position:sticky;top:0;z-index:50;background:var(--dark-red);padding:14px 24px;border-bottom:1px solid rgba(242,198,208,0.12)}
+.sticky-inner{max-width:680px;margin:0 auto;display:flex;align-items:center;gap:16px}
+.sticky-progress.hide{display:none}
+.progress{flex:1;height:8px;background:rgba(241,235,235,0.15);border-radius:100px;overflow:hidden}
+.progress-bar{height:100%;width:0;background:var(--blush);border-radius:100px;transition:width .3s}
+.progress-label{font-size:13px;font-weight:700;color:var(--stone);white-space:nowrap}
+.card-top{margin-bottom:28px!important}
+body.done .hero{display:none}
+body.done .form-wrap{margin-top:80px}
+#confetti{position:fixed;inset:0;pointer-events:none;z-index:100}
+.q{margin-bottom:38px}
+.q-num{display:inline-block;font-size:12px;font-weight:800;letter-spacing:0.16em;text-transform:uppercase;color:var(--dark-red);background:var(--blush);padding:3px 6px;margin:0 0 10px -6px;line-height:1.4}
+.q label.q-title,.q .q-title{display:block;font-size:21px;font-weight:800;line-height:1.25;letter-spacing:-0.01em;color:var(--ink);margin-bottom:6px}
+.q-hint{font-size:14px;color:var(--muted);margin-bottom:16px}
+textarea,input[type=text]{width:100%;font-family:inherit;font-size:16px;color:var(--ink);background:var(--off-white);border:1px solid var(--border);border-radius:14px;padding:14px 16px;resize:vertical;transition:border-color .2s,background .2s}
+textarea{min-height:110px}
+textarea:focus,input[type=text]:focus{outline:none;border-color:var(--bright-red);background:var(--white)}
+
+/* Rating */
+.rating{display:grid;grid-template-columns:repeat(10,1fr);gap:6px}
+.rating input,.chips input{position:absolute;opacity:0;pointer-events:none}
+.rating label{display:flex;align-items:center;justify-content:center;height:46px;border:1px solid var(--border-strong);border-radius:12px;font-weight:700;color:var(--ink-light);cursor:pointer;transition:all .15s}
+.rating label:hover{border-color:var(--bright-red)}
+.rating input:checked + label{background:var(--bright-red);border-color:var(--bright-red);color:var(--stone)}
+.rating input:focus-visible + label,.chips input:focus-visible + label{outline:2px solid var(--deep-red);outline-offset:2px}
+.rating-ends{display:flex;justify-content:space-between;font-size:12px;color:var(--muted);margin-top:8px}
+
+/* Chips */
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips label{padding:10px 18px;border:1px solid var(--border-strong);border-radius:100px;font-size:14px;font-weight:600;color:var(--ink-light);cursor:pointer;transition:all .15s;user-select:none}
+.chips label:hover{border-color:var(--bright-red)}
+.chips input:checked + label{background:var(--blush);border-color:var(--deep-red);color:var(--dark-red)}
+
+.optional-tag{font-size:11px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted);background:var(--stone);border-radius:100px;padding:3px 10px;margin-left:8px;vertical-align:middle}
+.submit-row{text-align:center;padding-top:8px}
+.submit-row .btn-primary{background:var(--blush);color:var(--dark-red);border-radius:14px;width:100%;max-width:420px;padding:20px 32px}
+.submit-row .btn-primary:hover{background:#eab3c0}
+.submit-row .btn-primary:disabled{opacity:.6;cursor:wait}
+.fine{font-size:13px;color:var(--muted);margin-top:14px}
+.error{display:none;font-size:14px;color:var(--bright-red);margin-top:12px;font-weight:600}
+
+/* Thank you */
+.thanks{display:none;text-align:center;padding:20px 0}
+.tick{width:72px;height:72px;border-radius:50%;background:var(--blush);display:flex;align-items:center;justify-content:center;margin:0 auto 22px}
+.tick svg{width:34px;height:34px}
+.thanks h2{font-size:clamp(28px,3.5vw,40px);font-weight:800;line-height:1.1;letter-spacing:-0.02em;margin-bottom:14px}
+.thanks h2 em{font-style:normal;color:var(--deep-red)}
+.thanks p{font-size:17px;color:var(--ink-light);max-width:480px;margin:0 auto}
+
+/* Footer */
+.wmhq-footer{background:var(--dark-red);color:rgba(241,235,235,0.55);padding:32px 24px 36px;text-align:center;border-top:1px solid rgba(241,235,235,0.08)}
+.wmhq-footer-inner{max-width:780px;margin:0 auto;display:flex;flex-direction:column;gap:12px;align-items:center}
+.wmhq-footer-copy{font-size:11px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:rgba(241,235,235,0.7)}
+.wmhq-footer-links,.wmhq-footer-social{display:flex;gap:20px;flex-wrap:wrap;justify-content:center}
+.wmhq-footer-links a,.wmhq-footer-social a{font-size:11px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:rgba(241,235,235,0.5);text-decoration:none}
+.wmhq-footer-links a:hover{color:var(--blush)}
+.wmhq-footer-social{gap:16px}
+.wmhq-footer-social a{width:38px;height:38px;border-radius:50%;border:1px solid rgba(242,198,208,0.35);display:flex;align-items:center;justify-content:center;transition:all .2s}
+.wmhq-footer-social a:hover{background:var(--blush)}
+.wmhq-footer-social svg{width:18px;height:18px;fill:var(--blush)}
+.wmhq-footer-social a:hover svg{fill:var(--dark-red)}
+
+@media (max-width:600px){
+  .card{padding:32px 22px}
+  .rating{grid-template-columns:repeat(5,1fr)}
+  .q label.q-title,.q .q-title{font-size:19px}
+}
+</style>
+</head>
+<body>
+
+<div class="sticky-progress" id="stickyProgress">
+  <div class="sticky-inner">
+    <div class="progress"><div class="progress-bar" id="progressBar"></div></div>
+    <div class="progress-label" id="progressLabel">0 of 9 answered</div>
+  </div>
+</div>
+
+<section class="hero">
+  <div class="hero-inner">
+    <h1>WMHQ member feedback to help me <em>build 2027.</em></h1>
+  </div>
+</section>
+
+<canvas id="confetti"></canvas>
+
+<div class="form-wrap" id="feedback">
+  <div class="card">
+    <form id="feedbackForm" novalidate>
+      <div class="card-top"><span class="time-pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9.5"/><path d="M12 7v5l3 2"/></svg>This will take 3 to 5 minutes</span></div>
+
+      <div class="q" data-q="rating">
+        <div class="q-num">Question 1</div>
+        <span class="q-title">How are you feeling about WMHQ right now?</span>
+        <p class="q-hint">1 is "not great", 10 is "I'd tell everyone".</p>
+        <div class="rating" role="radiogroup" aria-label="Rating from 1 to 10"><input type="radio" name="rating" id="r1" value="1"><label for="r1">1</label><input type="radio" name="rating" id="r2" value="2"><label for="r2">2</label><input type="radio" name="rating" id="r3" value="3"><label for="r3">3</label><input type="radio" name="rating" id="r4" value="4"><label for="r4">4</label><input type="radio" name="rating" id="r5" value="5"><label for="r5">5</label><input type="radio" name="rating" id="r6" value="6"><label for="r6">6</label><input type="radio" name="rating" id="r7" value="7"><label for="r7">7</label><input type="radio" name="rating" id="r8" value="8"><label for="r8">8</label><input type="radio" name="rating" id="r9" value="9"><label for="r9">9</label><input type="radio" name="rating" id="r10" value="10"><label for="r10">10</label></div>
+        <div class="rating-ends"><span>Not great</span><span>Obsessed</span></div>
+        <p class="q-req">Please pick a number.</p>
+      </div>
+      <div class="q" data-q="why">
+        <div class="q-num">Question 2</div>
+        <label class="q-title" for="why">Why did you give it that score?</label>
+        <p class="q-hint">What made it that number, and not one higher or lower?</p>
+        <textarea id="why" name="why_score" placeholder="I gave it that score because..."></textarea>
+        <p class="q-req">Please answer this one.</p>
+      </div>
+
+      <div class="q" data-q="love">
+        <div class="q-num">Question 3</div>
+        <span class="q-title">What do you love the most?</span>
+        <p class="q-hint">Tap as many as you like, then add anything I missed.</p>
+        <div class="chips"><input type="checkbox" name="love" id="l1" value="Live calls"><label for="l1">Live calls</label><input type="checkbox" name="love" id="l2" value="Call replays"><label for="l2">Call replays</label><input type="checkbox" name="love" id="l3" value="Trainings"><label for="l3">Trainings</label><input type="checkbox" name="love" id="l4" value="Member tools"><label for="l4">Member tools</label><input type="checkbox" name="love" id="l5" value="Ask JP"><label for="l5">Ask JP</label><input type="checkbox" name="love" id="l6" value="Subconscious work"><label for="l6">Subconscious work</label><input type="checkbox" name="love" id="l7" value="Voice drops"><label for="l7">Voice drops</label><input type="checkbox" name="love" id="l8" value="The community"><label for="l8">The community</label><input type="checkbox" name="love" id="l9" value="Workshops"><label for="l9">Workshops</label></div>
+        <textarea name="love_more" rows="3" placeholder="Anything else you love? (optional)" style="margin-top:14px;min-height:80px"></textarea>
+        <p class="q-req">Tap at least one, or write your own.</p>
+      </div>
+      <div class="q" data-q="want2027">
+        <div class="q-num">Question 4</div>
+        <label class="q-title" for="want2027">What do you want to see in 2027?</label>
+        <p class="q-hint">Topics, trainings, tools, call formats, anything. Dream a little.</p>
+        <textarea id="want2027" name="want_2027" placeholder="In 2027 I'd love WMHQ to have..."></textarea>
+        <p class="q-req">Please answer this one.</p>
+      </div>
+      <div class="q" data-q="improve">
+        <div class="q-num">Question 5</div>
+        <label class="q-title" for="improve">What would make it even better?</label>
+        <p class="q-hint">Be honest. This is how it gets better for you.</p>
+        <textarea id="improve" name="improve" placeholder="It would be even better if..."></textarea>
+        <p class="q-req">Please answer this one.</p>
+      </div>
+      <div class="q" data-q="win">
+        <div class="q-num">Question 6</div>
+        <label class="q-title" for="win">What's one win you've had since joining?</label>
+        <p class="q-hint">Big or small. A sale, a post you finally shared, a decision you stopped second-guessing.</p>
+        <textarea id="win" name="win" placeholder="Since joining, I..."></textarea>
+        <p class="q-req">Please answer this one.</p>
+      </div>
+      <div class="q" data-q="support">
+        <div class="q-num">Question 7</div>
+        <label class="q-title" for="support">How could Jess support you better or hold you more accountable?</label>
+        <p class="q-hint">Check-ins, deadlines, feedback on your work, more calls, a nudge when you go quiet. Tell me what would actually help.</p>
+        <textarea id="support" name="support" placeholder="I'd love Jess to..."></textarea>
+        <p class="q-req">Please answer this one.</p>
+      </div>
+      <div class="q" data-q="stuck">
+        <div class="q-num">Question 8</div>
+        <label class="q-title" for="stuck">What's the one thing you're still stuck on in your business?</label>
+        <p class="q-hint">The thing that keeps coming back. This helps me plan what we work on next year.</p>
+        <textarea id="stuck" name="stuck" placeholder="The thing I keep getting stuck on is..."></textarea>
+        <p class="q-req">Please answer this one.</p>
+      </div>
+
+      <div class="q" data-q="mindset">
+        <div class="q-num">Question 9</div>
+        <label class="q-title" for="mindset">What's one thing you're still stuck on with your mindset?</label>
+        <p class="q-hint">The thought, fear or pattern that keeps showing up. Visibility, pricing, being seen, backing yourself, anything.</p>
+        <textarea id="mindset" name="mindset" placeholder="The thing in my head that keeps getting in the way is..."></textarea>
+        <p class="q-req">Please answer this one.</p>
+      </div>
+      <div class="q">
+        <label class="q-title" for="name" style="font-size:17px">Your name <span class="optional-tag">Optional</span></label>
+        <p class="q-hint">Leave it blank to stay anonymous. Totally fine either way.</p>
+        <input type="text" id="name" name="name" placeholder="First name, or leave blank" autocomplete="given-name">
+      </div>
+
+      <div class="submit-row">
+        <button type="submit" class="btn-primary" id="submitBtn">Send my feedback</button>
+        <p class="fine">All questions are needed except your name.</p>
+        <p class="error" id="formError">A few questions still need an answer. They're marked in red.</p>
+      </div>
+    </form>
+
+    <div class="thanks" id="thanks">
+      <div class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="#660810" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+      <h2>Feedback sent. <em>Thank you.</em></h2>
+      <p>Your answers go straight to me and help shape what we build together in 2027. See you inside WMHQ.</p>
+    </div>
+  </div>
+</div>
+
+<footer class="wmhq-footer">
+  <div class="wmhq-footer-inner">
+    <p class="wmhq-footer-copy">&copy; <span id="footerYear"></span> Jessica Marie Holdings Pty Ltd. All rights reserved.</p>
+    <div class="wmhq-footer-links">
+      <a href="https://www.jessicapinili.com/jpinili-terms-conditions" target="_blank" rel="noopener">Terms &amp; Conditions</a>
+      <a href="https://www.jessicapinili.com/jpinili-privacy-statement" target="_blank" rel="noopener">Privacy</a>
+    </div>
+    <div class="wmhq-footer-social">
+      <a href="https://www.instagram.com/jesspinili/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .4-2.2.4-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-1.2-.1-1.8-.2-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8c.1-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zm0 4.7a5.1 5.1 0 100 10.2 5.1 5.1 0 000-10.2zm0 8.4a3.3 3.3 0 110-6.6 3.3 3.3 0 010 6.6zm5.3-9.8a1.2 1.2 0 100 2.4 1.2 1.2 0 000-2.4z"/></svg></a>
+      <a href="https://www.tiktok.com/@jesspinili" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24"><path d="M19.6 6.7a4.8 4.8 0 01-3.8-4.2V2h-3.4v13.7a2.9 2.9 0 11-2-2.7V9.5a6.3 6.3 0 105.4 6.2V8.8a8.1 8.1 0 003.8 1.2V6.7z"/></svg></a>
+      <a href="https://www.youtube.com/@jesspinili" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M23.5 6.2a3 3 0 00-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 00.5 6.2 31 31 0 000 12a31 31 0 00.5 5.8 3 3 0 002.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 002.1-2.1A31 31 0 0024 12a31 31 0 00-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg></a>
+      <a href="https://open.spotify.com/show/0dVGnR2Yoh3BhNO1CE7umD?si=a6a687b3bacf4e69" target="_blank" rel="noopener" aria-label="Podcast"><svg viewBox="0 0 24 24"><path d="M12 0a12 12 0 100 24 12 12 0 000-24zm5.5 17.3a.7.7 0 01-1 .3c-2.8-1.7-6.4-2.1-10.6-1.2a.7.7 0 11-.3-1.5c4.6-1 8.5-.6 11.7 1.4.4.2.5.6.2 1zm1.5-3.3a.9.9 0 01-1.3.3c-3.2-2-8.1-2.6-11.9-1.4a.9.9 0 11-.5-1.8c4.3-1.3 9.7-.7 13.4 1.6.4.3.5.9.3 1.3zm.1-3.4C15.3 8.3 8.9 8.1 5.2 9.2a1.1 1.1 0 11-.6-2.1c4.3-1.3 11.3-1 15.7 1.6a1.1 1.1 0 01-1.2 1.9z"/></svg></a>
+      <a href="https://substack.com/@jessicapinili" target="_blank" rel="noopener" aria-label="Substack"><svg viewBox="0 0 24 24"><path d="M3 3h18v2.6H3V3zm0 4.9h18v2.6H3V7.9zm0 4.9h18V22l-9-5-9 5v-9.2z"/></svg></a>
+    </div>
+  </div>
+</footer>
+
+<script>
+document.getElementById('footerYear').textContent = new Date().getFullYear();
+
+/* GOOGLE SHEETS: paste your Google Apps Script web app URL between the quotes.
+   While this is empty, the form still works and shows the thank-you screen. */
+const SHEET_URL = "https://script.google.com/macros/s/AKfycbxqkUIpL1oWQnm3bqict4XMLuk7m55kJvTR8A4fkSNYhWEHM7khumEWLm3FX0apFRiD/exec";
+
+const form = document.getElementById('feedbackForm');
+const bar = document.getElementById('progressBar');
+const label = document.getElementById('progressLabel');
+
+function getData(){
+  const fd = new FormData(form);
+  const t = k => (fd.get(k) || '').trim();
+  return {
+    timestamp: new Date().toISOString(),
+    rating: fd.get('rating') || '',
+    why_score: t('why_score'),
+    love: fd.getAll('love').join(', '),
+    love_more: t('love_more'),
+    want_2027: t('want_2027'),
+    improve: t('improve'),
+    win: t('win'),
+    support: t('support'),
+    stuck: t('stuck'),
+    mindset: t('mindset'),
+    name: t('name') || 'Anonymous'
+  };
+}
+
+function checks(d){
+  return {
+    rating: !!d.rating, why: !!d.why_score, love: !!(d.love || d.love_more),
+    want2027: !!d.want_2027, improve: !!d.improve, win: !!d.win,
+    support: !!d.support, stuck: !!d.stuck, mindset: !!d.mindset
+  };
+}
+
+function updateProgress(){
+  const c = checks(getData());
+  const done = Object.values(c).filter(Boolean).length;
+  bar.style.width = (done / 9 * 100) + '%';
+  label.textContent = done === 9 ? 'All 9 answered. Legend.' : done + ' of 9 answered';
+  document.querySelectorAll('.q.missing').forEach(q => { if (c[q.dataset.q]) q.classList.remove('missing'); });
+}
+form.addEventListener('input', updateProgress);
+form.addEventListener('change', updateProgress);
+
+form.addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const d = getData();
+  const c = checks(d);
+  const err = document.getElementById('formError');
+  let first = null;
+  document.querySelectorAll('.q[data-q]').forEach(q => {
+    const ok = c[q.dataset.q];
+    q.classList.toggle('missing', !ok);
+    if (!ok && !first) first = q;
+  });
+  if (first) {
+    err.style.display = 'block';
+    first.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    return;
+  }
+  err.style.display = 'none';
+  const btn = document.getElementById('submitBtn');
+  btn.disabled = true; btn.textContent = 'Sending...';
+
+  if (SHEET_URL) {
+    try {
+      await fetch(SHEET_URL, { method: 'POST', mode: 'no-cors', body: new URLSearchParams(d) });
+    } catch (x) { console.log('Sheet send failed', x); }
+  }
+  if (window.fbq) fbq('trackCustom', 'MemberFeedbackSubmitted');
+
+  showThanks(true);
+});
+
+function showThanks(burst){
+  form.style.display = 'none';
+  document.body.classList.add('done');
+  document.getElementById('stickyProgress').classList.add('hide');
+  document.getElementById('thanks').style.display = 'block';
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+  if (burst) confetti();
+}
+
+function confetti(){
+  const c = document.getElementById('confetti'), x = c.getContext('2d');
+  c.width = innerWidth; c.height = innerHeight;
+  const cols = ['#F2C6D0','#8D0004','#660810','#f1ebeb','#eab3c0'];
+  const ps = Array.from({length:180}, () => ({
+    x: c.width/2, y: c.height*0.35, vx:(Math.random()-0.5)*16, vy:Math.random()*-14-4,
+    s:Math.random()*8+5, r:Math.random()*6, vr:(Math.random()-0.5)*0.3, c:cols[Math.random()*cols.length|0]
+  }));
+  let f = 0;
+  (function tick(){
+    x.clearRect(0,0,c.width,c.height);
+    ps.forEach(p => { p.vy += 0.35; p.vx *= 0.99; p.x += p.vx; p.y += p.vy; p.r += p.vr;
+      x.save(); x.translate(p.x,p.y); x.rotate(p.r); x.fillStyle = p.c; x.fillRect(-p.s/2,-p.s/4,p.s,p.s/2); x.restore(); });
+    if (++f < 220) requestAnimationFrame(tick); else x.clearRect(0,0,c.width,c.height);
+  })();
+}
+
+/* Preview the confirmation screen by adding ?preview=thanks to the page link */
+if (new URLSearchParams(location.search).get('preview') === 'thanks') {
+  showThanks(true);
+}
+</script>
+</body>
+</html>

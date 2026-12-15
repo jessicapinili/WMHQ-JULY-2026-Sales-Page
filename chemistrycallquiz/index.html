@@ -3,12 +3,24 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>WMHQ Chemistry Call | Woman Mastery HQ™</title>
+<title>WMHQ Chemistry Call | Jess Pinili</title>
+<link rel="icon" type="image/png" href="/chemistrycallquiz/img/favicon.png">
+<link rel="apple-touch-icon" href="/chemistrycallquiz/img/favicon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Woman Mastery HQ™">
+<meta property="og:url" content="https://womanmasteryhq.com/chemistrycallquiz/">
+<meta property="og:title" content="WMHQ Chemistry Call | Jess Pinili">
+<meta property="og:description" content="Answer five quick questions before your free 20-minute chemistry call with Jess Pinili.">
+<meta property="og:image" content="https://womanmasteryhq.com/chemistrycallquiz/img/social-share.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="720">
+<meta property="og:image:alt" content="Woman Mastery HQ">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="WMHQ Chemistry Call | Jess Pinili">
+<meta name="twitter:description" content="Answer five quick questions before your free 20-minute chemistry call with Jess Pinili.">
+<meta name="twitter:image" content="https://womanmasteryhq.com/chemistrycallquiz/img/social-share.png">
 <meta name="description" content="Ready to join WMHQ but have a question first? Answer five quick questions before your free 20-minute chemistry call with Jess Pinili.">
 <meta name="theme-color" content="#270707">
-<meta property="og:title" content="Ready to join WMHQ? Have a question first?">
-<meta property="og:description" content="Answer five quick questions before your free 20-minute chemistry call with Jess Pinili.">
-<meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -207,34 +219,64 @@ footer a{text-decoration:none;padding:7px 0}
      o:['I’ve read the page, can invest now and have a question before joining','I’ve read the page and am ready to join without a call','I haven’t read the full details yet','I’m interested, but won’t be ready to invest within the next 30 days']}
   ];
   var R = {
-    talk:{log:'Ready to talk', t:'Let’s clarify what you need to know.',
+    talk:{slug:'book-your-call', log:'Ready to talk', t:'Let’s clarify what you need to know.',
       b:['Book your free 20-minute chemistry call with me. Bring the question you shared so we can talk through the support and whether WMHQ is the right next step.','Please come having read the sales page. Your detailed business review and action plan happen during your private onboarding once you join.']},
-    join:{log:'Ready to join', t:'Ready? Let’s get you inside.',
+    join:{slug:'join-wmhq', log:'Ready to join', t:'Ready? Let’s get you inside.',
       b:['Choose $450/month with a six-month commitment, or $2,700 paid in full for six months. Once you join, we’ll arrange your private onboarding review.'],
       a:[['monthly','Join Monthly, $450/month'],['full','Pay In Full, $2,700']]},
-    read:{log:'Review details first', t:'Start with the full picture.',
+    read:{slug:'read-the-details', log:'Review details first', t:'Start with the full picture.',
       b:['Read through what’s included, how the support works and the commitment. If you can see yourself inside and still have a question before joining, come back and book a chemistry call.'],
       a:[['sales','Read The WMHQ Details']]},
-    later:{log:'Not ready yet', t:'Come back when you’re ready to take the next step.',
+    later:{slug:'not-yet', log:'Not ready yet', t:'Come back when you’re ready to take the next step.',
       b:['If investing isn’t on the cards in the next 30 days, keep the WMHQ page handy and revisit it when the timing works for you.'],
       a:[['sales','View The WMHQ Page']]},
-    mismatch:{log:'Support mismatch', t:'WMHQ may offer more hands-on support than you’re looking for.',
+    mismatch:{slug:'other-resources', log:'Support mismatch', t:'WMHQ may offer more hands-on support than you’re looking for.',
       b:['The membership centres on personalised feedback, business coaching and subconscious mentorship. If you mainly want templates or a self-paced course, review the other resources available.'],
       a:[['resources','See Other Resources']]}
   };
 
-  var $=function(id){return document.getElementById(id)}, ans=[], person={}, cur=0, busy=false, done=false;
+  var $=function(id){return document.getElementById(id)}, ans=[], person={}, cur=0, busy=false, sent='';
   function el(tag,cls,text){var e=document.createElement(tag);if(cls)e.className=cls;if(text)e.textContent=text;return e}
   function show(id,focus){
     document.querySelectorAll('.screen').forEach(function(s){s.classList.toggle('active',s.id===id)});
     window.scrollTo(0,0);
     if(focus)$(focus).focus({preventScroll:true});
   }
+  // ===== WEB ADDRESS FOR EACH STEP =====
+  // Each name here also needs a small folder in GitHub, so refreshing the page works.
+  var BASE=location.pathname.replace(/index\.html$/,'').replace(/\/?$/,'/');
+  function setUrl(slug,replace){
+    try{history[replace?'replaceState':'pushState']({s:slug},'',BASE+(slug?slug+'/':''))}catch(e){}
+  }
+  // Remembers progress in this browser tab only, so a refresh or the back button doesn't lose it.
+  function remember(){try{sessionStorage.setItem('wmhqQuiz',JSON.stringify({p:person,a:ans,q:$('question').value,s:sent}))}catch(e){}}
+  (function(){try{var m=JSON.parse(sessionStorage.getItem('wmhqQuiz'));if(m){person=m.p||{};ans=(m.a||[]).map(function(x){return x===null?undefined:x});sent=m.s||'';$('question').value=m.q||'';$('name').value=person.name||'';$('email').value=person.email||''}}catch(e){}})();
+  function answered(n){for(var i=0;i<n;i++)if(ans[i]===undefined)return false;return true}
+  function complete(){return !!person.email&&answered(5)&&(ans[4]!==0||!!$('question').value.trim())}
+  // Opens a step from its address. If earlier steps are missing, goes to the first one she still needs.
+  function open(slug,replaceUrl){
+    var n=/^question([1-5])$/.exec(slug), isRes=Object.keys(R).some(function(k){return R[k].slug===slug}), to=slug;
+    if(slug&&slug!=='details'&&!n&&!isRes)to='';
+    if((n||isRes)&&!person.email)to='';
+    else if(n||isRes){
+      var need=n?+n[1]-1:5, i=0;while(i<need&&ans[i]!==undefined)i++;
+      if(i<need)to='question'+(i+1);
+      else if(isRes)to=complete()?R[route()].slug:'question5';
+    }
+    if(replaceUrl||to!==slug)setUrl(to,true);
+    if(!to)show('s-intro');
+    else if(to==='details')show('s-contact');
+    else if(/^question/.test(to)){cur=+to.slice(8)-1;render()}
+    else result();
+  }
+  function go(slug){setUrl(slug);open(slug)}
+  window.addEventListener('popstate',function(e){open(e.state&&e.state.s||'')});
+
   document.querySelectorAll('[data-link]').forEach(function(a){a.href=LINKS[a.dataset.link]});
   $('yr').textContent=new Date().getFullYear();
   Q.forEach(function(){$('prog').appendChild(el('span'))});
 
-  $('start').onclick=function(){show('s-contact');document.querySelector('#s-contact h2').focus({preventScroll:true})};
+  $('start').onclick=function(){go('details');document.querySelector('#s-contact h2').focus({preventScroll:true})};
   $('contact').onsubmit=function(e){
     e.preventDefault();
     var n=$('name').value.trim(), m=$('email').value.trim();
@@ -243,7 +285,7 @@ footer a{text-decoration:none;padding:7px 0}
     $('contactErr').textContent='';
     if(!person.email&&window.fbq)fbq('track','Lead');
     person={name:n,email:m};
-    cur=0;render();
+    remember();go('question1');
   };
 
   function render(){
@@ -263,7 +305,7 @@ footer a{text-decoration:none;padding:7px 0}
   }
   function pick(i){
     if(busy)return;
-    ans[cur]=i;
+    ans[cur]=i;remember();
     Array.prototype.forEach.call($('opts').children,function(b,n){b.classList.toggle('sel',n===i);b.setAttribute('aria-pressed',n===i)});
     if(cur===4&&i===0){
       $('clarify').classList.add('open');$('question').focus({preventScroll:true});
@@ -271,9 +313,9 @@ footer a{text-decoration:none;padding:7px 0}
     }
     $('clarify').classList.remove('open');
     busy=true;
-    setTimeout(function(){if(cur<4){cur++;render()}else finish()},260);
+    setTimeout(function(){if(cur<4)go('question'+(cur+2));else finish()},260);
   }
-  $('back').onclick=function(){if(busy)return;if(cur){cur--;render()}else show('s-contact')};
+  $('back').onclick=function(){if(busy)return;go(cur?'question'+cur:'details')};
   $('clarify').onsubmit=function(e){
     e.preventDefault();
     if(!$('question').value.trim()){$('qErr').textContent='Add your question to continue.';$('question').focus();return}
@@ -293,9 +335,13 @@ footer a{text-decoration:none;padding:7px 0}
     try{fetch(SHEET,{method:'POST',mode:'no-cors',keepalive:true,headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(data)}).catch(function(){})}catch(e){}
   }
   function finish(){
-    if(done)return;done=true;
+    var sig=JSON.stringify([person,ans,ans[4]===0?$('question').value.trim():'']);
+    if(sig!==sent){save(route());sent=sig} // refreshing or going back never saves the same answers twice
+    remember();go(R[route()].slug);
+  }
+  function result(){
     var k=route(), r=R[k], box=$('ra');
-    save(k);
+    box.textContent='';$('rb').textContent='';
     $('rt').textContent=r.t;r.b.forEach(function(p){$('rb').appendChild(el('p','',p))});
     if(k==='talk'){
       box.className='cal';var h=el('div');h.id='calHolder';box.appendChild(h);
@@ -313,6 +359,8 @@ footer a{text-decoration:none;padding:7px 0}
     }
     show('s-res','rt');
   }
+
+  open(new URLSearchParams(location.search).get('step')||'',true);
 })();
 </script>
 </body>

@@ -24,6 +24,14 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-P8KHVCJT83"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-P8KHVCJT83');
+</script>
 <!-- Meta Pixel Code -->
 <script>
 !function(f,b,e,v,n,t,s)
@@ -130,7 +138,10 @@ footer p{text-wrap:balance}
 footer{padding:30px 24px calc(34px + env(safe-area-inset-bottom));text-align:center;border-top:1px solid rgba(241,235,235,.1);font-size:13px;font-weight:500;color:rgba(241,235,235,.7)}
 footer nav{display:flex;flex-wrap:wrap;justify-content:center;gap:2px 20px;margin-top:8px}
 footer a{text-decoration:none;padding:7px 0}
-@media(hover:hover){.btn:hover{background:var(--merlot)}.btn.line:hover{background:rgba(102,8,16,.08)}.opt:not(.sel):hover{background:var(--stone);transform:translateY(-2px)}footer a:hover,.bar a:hover{color:var(--blush)}}
+footer .soc{gap:6px;margin-top:12px}
+footer .soc a{width:44px;height:44px;padding:0;display:grid;place-items:center;color:var(--blush)}
+.soc svg{width:22px;height:22px;fill:currentColor}
+@media(hover:hover){.btn:hover{background:var(--merlot)}.btn.line:hover{background:rgba(102,8,16,.08)}.opt:not(.sel):hover{background:var(--stone);transform:translateY(-2px)}footer a:hover,.bar a:hover{color:var(--blush)}footer .soc a:hover{color:var(--white)}}
 @media(max-width:540px){main{padding:0 10px 32px}.bar{padding:12px 20px}.card{border-radius:26px}.top{padding:24px 22px 26px}.bottom{padding:22px 22px 24px}.q{padding:22px 18px 22px}.stamp{width:88px;height:88px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
@@ -147,7 +158,7 @@ footer a{text-decoration:none;padding:7px 0}
       <hr class="dash">
       <p>If you’ve read the WMHQ page, can see yourself inside and have a few questions before committing, book a free 20-minute chemistry call with me.</p>
       <p>Answer five quick questions so I have context before we talk. We’ll clarify what you need to know and check whether the support fits your business and goals.</p>
-      <p class="mark"><span>Please read the sales page before continuing. This call is for deciding whether to join. For personalised advice on your content, offers or sales strategy, book a paid strategy session.</span></p>
+      <p class="mark"><span>Please read the sales page before booking. This call is to clarify any questions you have before joining WMHQ. If you’re looking for personalised advice on your business, content, offers or sales, book a paid strategy session below.</span></p>
       <div class="links"><a data-link="sales" target="_blank" rel="noopener">Read the WMHQ details</a><a data-link="strategy" target="_blank" rel="noopener">View paid strategy sessions</a></div>
     </div>
     <div class="bottom"><p class="meta">5 questions <i aria-hidden="true">|</i> 30 seconds</p><button class="btn" id="start">Start &rarr;</button><p class="credit">Created by Jess Pinili</p></div>
@@ -189,7 +200,7 @@ footer a{text-decoration:none;padding:7px 0}
 <footer>
   <p>&copy; <span id="yr">2026</span> Jessica Marie Holdings Pty Ltd. All rights reserved.</p>
   <nav aria-label="Legal"><a href="https://www.jessicapinili.com/jpinili-terms-conditions" target="_blank" rel="noopener">Terms &amp; Conditions</a><a href="https://www.jessicapinili.com/jpinili-privacy-statement" target="_blank" rel="noopener">Privacy</a></nav>
-  <nav aria-label="Social"><a href="https://www.instagram.com/jesspinili/" target="_blank" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@jesspinili" target="_blank" rel="noopener">TikTok</a><a href="https://www.youtube.com/@jesspinili" target="_blank" rel="noopener">YouTube</a><a href="https://open.spotify.com/show/0dVGnR2Yoh3BhNO1CE7umD" target="_blank" rel="noopener">Podcast</a><a href="https://substack.com/@jessicapinili" target="_blank" rel="noopener">Substack</a></nav>
+  <nav class="soc" aria-label="Social"><a href="https://www.instagram.com/jesspinili/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 4 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 4.8a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zm5.2-9.6a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg></a><a href="https://www.tiktok.com/@jesspinili" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.6 2h-3.4v13.4a2.9 2.9 0 1 1-2.9-2.9c.3 0 .6 0 .9.1V9.1a6.3 6.3 0 1 0 5.4 6.3V8.6a8 8 0 0 0 4.4 1.3V6.5a4.5 4.5 0 0 1-4.4-4.5z"/></svg></a><a href="https://www.youtube.com/@jesspinili" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.8 15.1V8.9l5.8 3.1-5.8 3.1z"/></svg></a><a href="https://open.spotify.com/show/0dVGnR2Yoh3BhNO1CE7umD?si=a6a687b3bacf4e69" target="_blank" rel="noopener" aria-label="Podcast"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1a11 11 0 1 0 0 22 11 11 0 0 0 0-22zm5 15.9a.7.7 0 0 1-1 .2c-2.8-1.7-6.3-2.1-10.4-1.1a.7.7 0 1 1-.3-1.4c4.5-1 8.4-.6 11.5 1.3.3.2.4.7.2 1zm1.4-3.1a.9.9 0 0 1-1.2.3c-3.2-2-8.1-2.5-11.9-1.4a.9.9 0 1 1-.5-1.7c4.3-1.3 9.7-.7 13.3 1.6.4.3.6.8.3 1.2zm.1-3.2C14.7 8.3 8.5 8.1 4.9 9.2a1.1 1.1 0 1 1-.6-2.1C8.4 5.9 15.3 6.1 19.6 8.7a1.1 1.1 0 0 1-1.1 1.9z"/></svg></a><a href="https://substack.com/@jessicapinili" target="_blank" rel="noopener" aria-label="Substack"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 3h17v2.4h-17V3zm0 4.6h17V10h-17V7.6zm0 4.6h17V22l-8.5-4.7L3.5 22v-9.8z"/></svg></a></nav>
 </footer>
 <script>
 (function(){
@@ -246,7 +257,9 @@ footer a{text-decoration:none;padding:7px 0}
   // Each name here also needs a small folder in GitHub, so refreshing the page works.
   var BASE=location.pathname.replace(/index\.html$/,'').replace(/\/?$/,'/');
   function setUrl(slug,replace){
-    try{history[replace?'replaceState':'pushState']({s:slug},'',BASE+(slug?slug+'/':''))}catch(e){}
+    // Keeps tracking tags (utm, fbclid) on the address she arrives on, so Google and Meta can read them.
+    var p=new URLSearchParams(location.search);p.delete('step');var q=replace&&p.toString()?'?'+p:'';
+    try{history[replace?'replaceState':'pushState']({s:slug},'',BASE+(slug?slug+'/':'')+q)}catch(e){}
   }
   // Remembers progress in this browser tab only, so a refresh or the back button doesn't lose it.
   function remember(){try{sessionStorage.setItem('wmhqQuiz',JSON.stringify({p:person,a:ans,q:$('question').value,s:sent}))}catch(e){}}

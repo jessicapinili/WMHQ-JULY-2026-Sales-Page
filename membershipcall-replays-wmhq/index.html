@@ -477,6 +477,18 @@ h1 em{font-style:normal;color:#F2C6D0}
 @media(min-width:701px) and (max-width:900px){.bar .cal-link{font-size:18px;padding:16px 34px}}
 .card.soon{filter:grayscale(1);opacity:.55;pointer-events:none;user-select:none}
 .card.soon .watched{display:none}
+/* player controls fit the player's own width, so nothing is cut off in a small window */
+.player{container-type:inline-size}
+.ctrls{box-sizing:border-box}
+.card h2{text-wrap:balance}
+.ctrls button,.c-time{flex:none}
+.c-seek{min-width:0}
+.c-vol{flex:0 1 80px;min-width:0}
+@container (max-width:620px){.ctrls{gap:8px;padding:10px 12px}.c-vol{flex-basis:56px}.c-speed{min-width:38px}}
+@container (max-width:500px){.ctrls{flex-wrap:wrap;gap:2px 8px;padding:8px 10px}.c-seek{order:-1;flex:1 0 100%;width:100%;margin:0}.c-time{margin-right:auto}.c-vol{display:block}}
+@container (max-width:340px){.c-vol{display:none}.ctrls{gap:2px 4px;padding:6px 8px}.ctrls button{padding:2px}.ctrls svg{width:16px;height:16px}.c-time{font-size:10px;letter-spacing:-.02em}.c-speed{min-width:32px;font-size:11px}.big-play{width:48px;height:48px;top:42%}.big-play svg{width:22px;height:22px}}
+/* mid-size windows: dropdowns and tool card go under the video so it stays a good size */
+@media(min-width:901px) and (max-width:1240px){.card{grid-template-columns:minmax(0,1fr)}}
 .card.vsoon .watched,.card.vsoon .big-play,.card.vsoon .ctrls,.card.vsoon .piptip{display:none}
 .card.vsoon .soon-badge{background:var(--deep-red)}
 .card.vsoon .player video{pointer-events:none}

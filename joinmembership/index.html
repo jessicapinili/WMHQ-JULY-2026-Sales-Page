@@ -897,6 +897,15 @@ footer{background:var(--oxblood);padding:46px 0 42px;text-align:center;color:rgb
 .ys-two p:first-child b{display:block;margin-bottom:14px}
 .who-close{grid-column:1/-1;margin-top:36px;text-align:center;font-size:17px;line-height:1.75;text-wrap:balance}
 .who-no-close{margin-top:22px;padding-top:18px;border-top:1px solid rgba(59,1,0,.15);font-weight:700;color:var(--oxblood);font-size:15px;line-height:1.6;text-wrap:pretty}
+.cc-steps strong{font-weight:800;color:var(--oxblood)}.cc-lede+.cc-lede{margin-top:12px}
+.price-sub{font-family:var(--serif);font-style:italic;font-size:clamp(22px,2.6vw,30px);line-height:1.2;color:var(--blush);margin:8px 0 22px;text-wrap:balance}
+.ccb{background:var(--parchment);padding:0 0 90px}
+.ccb-card{background:var(--oxblood);color:var(--parchment);border:3px dotted var(--blush);border-radius:var(--r-xl);padding:44px 48px;display:grid;grid-template-columns:1.4fr 1fr;gap:40px;align-items:center}
+.ccb h2{font-size:clamp(30px,3.6vw,46px);margin-bottom:16px}.ccb h2 i{color:var(--blush)}
+.ccb p{font-size:16px;line-height:1.7;color:rgba(243,236,227,.82);text-wrap:pretty}
+.ccb-act{text-align:center}.ccb-act .btn{display:block}.ccb .cc-fine{margin-top:12px;color:var(--rose)}
+@media(max-width:860px){.ccb{padding:0 0 60px}.ccb-card{grid-template-columns:1fr;gap:24px;padding:30px 24px}}
+.ccb .ccb-note{margin-top:14px;font-size:13px;line-height:1.6;color:rgba(243,236,227,.65)}
 </style>
 </head>
 <body id="top">
@@ -983,6 +992,24 @@ footer{background:var(--oxblood);padding:46px 0 42px;text-align:center;color:rgb
 </section>
 
 <!-- WHY YOU CAN'T SEE IT -->
+<!-- CHEMISTRY CALL PROMPT -->
+<section class="ccb">
+  <div class="wrap">
+    <div class="ccb-card reveal">
+      <div>
+        <div class="lab tag" style="margin-bottom:16px">Still deciding?</div>
+        <h2 class="d">Make your decision <i class="sweep">with confidence.</i></h2>
+        <p>Book a free 20-minute Chemistry Call with me. Get your remaining questions answered, see how WMHQ would fit into your actual business and find out whether it&rsquo;s the right support for your next revenue milestone.</p>
+      </div>
+      <div class="ccb-act">
+        <a href="https://womanmasteryhq.com/chemistrycallquiz" target="_blank" rel="noopener" class="btn btn-light cc-pulse">Book My Chemistry Call</a>
+        <p class="cc-fine">Free &middot; 20 minutes</p>
+        <p class="ccb-note">Please read the sales page before booking. This is a membership suitability call, not a business strategy session.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="ys">
   <div class="wrap">
     <div class="ys-top">
@@ -991,11 +1018,13 @@ footer{background:var(--oxblood);padding:46px 0 42px;text-align:center;color:rgb
         <p class="ys-why reveal">You don&rsquo;t need to spend the next five years learning how to scale it the hard way.</p>
       </div>
       <div class="ys-copy reveal">
-        <p>You&rsquo;ve shipped the orders or booked the clients. People already pay for what you sell.</p>
-        <p><b>Now you&rsquo;re looking at a business that works and asking, &ldquo;Where would I put my time and money if I wanted this to grow a hell of a lot faster?&rdquo;</b></p>
-        <p>Maybe it&rsquo;s backing the product people already come back for. Maybe it&rsquo;s raising the price of the service that&rsquo;s booked out. <span class="hl-b">You&rsquo;re ready to invest, and you want someone who&rsquo;ll get close enough to your business to have an informed opinion about what you do next.</span></p>
-        <p>That&rsquo;s what we do inside Woman Mastery HQ&trade;. We look at your offers, your numbers and the decisions you&rsquo;re too close to see clearly.</p>
-        <p class="ys-need"><span class="hl-b">Then we decide what&rsquo;s worth backing and get to work.</span></p>
+        <p>You&rsquo;ve shipped the orders, booked the clients and proven people will pay for what you sell.</p>
+        <p><b>Now you want to know how to turn what&rsquo;s already working into a hell of a lot more revenue.</b></p>
+        <p>Maybe you&rsquo;ve got a best-selling product that could be making twice as much. A service that&rsquo;s booked out but underpriced. An audience of 10,000 people you&rsquo;re barely converting into customers.</p>
+        <p>You can see the potential. What you don&rsquo;t want is to spend another six months, thousands of dollars and hundreds of hours working out how to unlock it.</p>
+        <p><span class="hl-b">You want to know where your next $10K, $20K or $50K could come from, and what to prioritise to get there.</span></p>
+        <p>That&rsquo;s what we work on inside Woman Mastery HQ&trade;. We look at your actual business. Your offers, your numbers, your marketing, your sales systems and the patterns influencing your decisions.</p>
+        <p class="ys-need"><span class="hl-b">So you can spend less time figuring out how to grow your business and more time actually growing it.</span></p>
       </div>
     </div>
 
@@ -1307,8 +1336,9 @@ footer{background:var(--oxblood);padding:46px 0 42px;text-align:center;color:rgb
   <div class="price-bg" aria-hidden="true"></div>
   <div class="wrap">
     <h2 class="d reveal">The <i class="sweep">investment.</i></h2>
-    <p class="price-offer">Season 1 doors close 23 December and open again 1 February</p>
-    <p class="price-lede">Join now and get access to Season 1 and Season 2, plus Season 1 pricing. Six month commitment, then it continues month to month.</p>
+    <p class="price-sub">Private coaching expertise. Without the private coaching price tag.</p>
+    <p class="price-offer">Season 1 enrolments close 23 December and reopen 1 February.</p>
+    <p class="price-lede">Join before doors close to secure access to both Season 1 and Season 2 at Season 1 pricing. Give yourself six months of expert feedback, better business decisions and ongoing support as you work towards your next revenue milestone.</p>
 
     <div class="price-grid">
       <div class="price-card dark pop lift">
@@ -1351,20 +1381,21 @@ footer{background:var(--oxblood);padding:46px 0 42px;text-align:center;color:rgb
   <div class="wrap">
     <div class="cc-grid">
       <div>
-        <div class="lab tag" style="margin-bottom:22px">Still deciding</div>
-        <h2 class="d reveal">Ready to join? <i class="sweep">Have a question first?</i></h2>
-        <p class="cc-lede">If you&rsquo;ve read the page, can see yourself inside WMHQ and have a few questions before committing, book a free 20 minute chemistry call with me. <b>We&rsquo;ll clarify what you need to know and check whether the support fits your business and goals.</b></p>
+        <div class="lab tag" style="margin-bottom:22px">Still deciding?</div>
+        <h2 class="d reveal">20 minutes could answer <i class="sweep">what&rsquo;s keeping you from joining.</i></h2>
+        <p class="cc-lede">You&rsquo;ve read the page, can see how WMHQ could support your business, but have a few questions before making a decision.</p>
+        <p class="cc-lede">Book a free 20-minute Chemistry Call with me. <b>We&rsquo;ll talk about where your business is now, where you want to take it and whether WMHQ is the right support to get you there.</b></p>
         <ul class="cc-steps">
-          <li><b>01</b><span>Come with a clear question about joining.</span></li>
-          <li><b>02</b><span>We&rsquo;ll talk through your situation and how WMHQ could support you.</span></li>
-          <li><b>03</b><span>You&rsquo;ll leave knowing whether it&rsquo;s the right next step.</span></li>
+          <li><b>01</b><span><strong>Get your remaining questions answered.</strong> Know exactly what you&rsquo;re investing in before committing.</span></li>
+          <li><b>02</b><span><strong>See how WMHQ fits your business.</strong> Understand how you&rsquo;d use the membership to support your specific goals.</span></li>
+          <li><b>03</b><span><strong>Make a confident decision.</strong> Leave knowing whether WMHQ makes sense for your next stage of growth.</span></li>
         </ul>
       </div>
 
       <div class="cc-card pop">
         <a href="https://womanmasteryhq.com/chemistrycallquiz" target="_blank" rel="noopener" class="btn btn-dark cc-pulse">Book My Chemistry Call</a>
         <p class="cc-fine">Free &middot; 20 minutes</p>
-        <p class="cc-note">Please read the details above before booking. This call is for deciding whether to join. For advice on your content, offers or sales strategy, book a paid strategy session.</p>
+        <p class="cc-note">This is a membership suitability call, not a free business strategy session. Please read the sales page before booking.</p>
       </div>
     </div>
   </div>

@@ -336,7 +336,7 @@
   document.getElementById('acceptForm').addEventListener('submit',async function(e){
     e.preventDefault();
     const f=this;
-    const SCRIPT_URL='https://script.google.com/macros/s/AKfycby4f-AKuqRPGI1LrV0DbK7OG1py1pQRMh15P1GtEnHTl1iicRkfe_GRDIUcOyKQdkkWTA/exec';
+    const SCRIPT_URL='https://script.google.com/macros/s/AKfycbzTOooeaE844lZhKhB_4n3_fU8sM3-7uZ5DtuRMJ6MzrgtDPAqF1BjK2ooROp1VL_VOsw/exec';
     const btn=f.querySelector('button');btn.textContent='Sending...';btn.disabled=true;
     try{ await fetch(SCRIPT_URL,{method:'POST',mode:'no-cors',body:new URLSearchParams(new FormData(f))}); }catch(err){}
     document.getElementById('fields').style.display='none';

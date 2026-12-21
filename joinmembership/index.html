@@ -907,6 +907,24 @@ footer{background:var(--oxblood);padding:46px 0 42px;text-align:center;color:rgb
 @media(max-width:860px){.ccb{padding:0 0 60px}.ccb-card{grid-template-columns:1fr;gap:24px;padding:30px 24px}}
 .ccb .ccb-note{margin-top:14px;font-size:13px;line-height:1.6;color:rgba(243,236,227,.65)}
 .price-offer{max-width:720px;text-wrap:pretty;line-height:1.55}
+.hero-wl{max-width:460px}.hero-wl .rp-form input{background:rgba(255,255,255,.96);border-color:transparent}
+.hero-cc{display:inline-block;margin-top:14px;color:var(--parchment);font-weight:700;font-size:14px;text-underline-offset:4px}
+.wl-card{margin:28px auto 0;max-width:1000px;background:var(--parchment);color:var(--ink);border:4px solid var(--blush);border-radius:var(--r-xl);padding:34px;display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:center}
+.wl-card h3{font-family:var(--disp);font-weight:700;text-transform:uppercase;letter-spacing:-.04em;font-size:clamp(26px,3vw,38px);line-height:1;margin-bottom:12px}.wl-card h3 i{font-family:var(--serif);font-weight:400;text-transform:none;letter-spacing:0;color:var(--cocoa)}
+.wl-card p{font-size:16px;line-height:1.6}.wl-card .rp-form{max-width:none}
+@media(max-width:860px){.wl-card{grid-template-columns:1fr;gap:20px;padding:24px}}
+.hero-card{background:var(--parchment);color:var(--ink);border:4px solid var(--blush);outline:2px dotted var(--blush);outline-offset:7px;border-radius:var(--r-xl);padding:34px 32px;align-self:center;max-width:460px;width:100%;justify-self:end;box-shadow:0 30px 70px rgba(0,0,0,.35)}
+.hero-card h2{font-family:var(--disp);font-weight:700;text-transform:uppercase;letter-spacing:-.045em;font-size:34px;line-height:1;margin-bottom:12px}.hero-card h2 i{font-family:var(--serif);font-weight:400;text-transform:none;letter-spacing:0;color:var(--cocoa)}
+.hero-card-sub{font-size:15px;line-height:1.55;color:rgba(20,16,18,.75);margin-bottom:18px}
+.hero-card .hero-wl{max-width:none}.hero-card .rp-form input{background:#fff;border:1px solid rgba(74,36,32,.3)}
+.hero-card .hero-cc{color:var(--oxblood)}
+.wl-big{margin-top:8px}
+@media(max-width:900px){.hero-card{justify-self:stretch;max-width:none;padding:26px 22px;margin-top:10px}}
+.wl-sel{position:relative}.wl-sel::after{content:"";position:absolute;right:20px;top:50%;width:9px;height:9px;border-right:2px solid var(--oxblood);border-bottom:2px solid var(--oxblood);transform:translateY(-70%) rotate(45deg);pointer-events:none}
+.rp-form select{width:100%;font-family:'DM Sans',sans-serif;font-size:16px;color:var(--ink);background:#fff;border:1px solid rgba(74,36,32,0.3);border-radius:14px;padding:15px 46px 15px 18px;-webkit-appearance:none;appearance:none;cursor:pointer}
+.rp-form select:invalid{color:rgba(20,16,18,0.58)}.rp-form select option{color:var(--ink)}
+.rp-form select:focus{outline:2px solid var(--rose);outline-offset:1px;border-color:var(--oxblood)}
+.wl-q{display:flex;flex-direction:column;gap:7px;font-size:14px;font-weight:700;color:var(--oxblood);text-wrap:pretty}
 </style>
 </head>
 <body id="top">
@@ -915,7 +933,7 @@ footer{background:var(--oxblood);padding:46px 0 42px;text-align:center;color:rgb
   <div class="nav-in">
     <a href="#top" class="nav-logo lab">Woman Mastery HQ&trade;</a>
     <p class="nc-top" data-next-call hidden><i></i><span class="nc-k"></span><b class="nc-n"></b><span class="nc-w"></span></p>
-    <a href="#price" class="nav-cta">Join WMHQ</a>
+    <a href="#waitlist" class="nav-cta">Join the waitlist</a>
   </div>
 </nav>
 
@@ -925,31 +943,32 @@ footer{background:var(--oxblood);padding:46px 0 42px;text-align:center;color:rgb
   <div class="wrap">
     <div class="hero-top lab">
       <span>Woman Mastery HQ&trade; Membership</span>
-      <span>Season 1 doors close 23 December</span>
+      <span>Enrolment closed &middot; Waitlist open</span>
     </div>
 
     <div class="hero-grid">
       <div class="hero-l">
-        <h1 class="d reveal">Stop guessing what to fix. <i class="sweep">Get your business audited</i> every week.</h1>
-        <p class="hero-sub reveal"><span class="hl">Weekly business coaching, advisory and subconscious mentorship with Jess Pinili.</span> Expert eyes on your business. A clear plan for what&rsquo;s next. And support when your own head gets in the way. Build your next level with support.</p>
-        <div class="hero-ctas reveal">
-          <a href="#price" class="btn btn-light">Join WMHQ</a>
-          <a href="https://womanmasteryhq.com/chemistrycallquiz" target="_blank" rel="noopener" class="btn btn-ghost">Book a chemistry call</a>
+        <h1 class="d reveal">Want me to look at your business every single week? <i class="sweep">Get on the list.</i></h1>
+        <p class="hero-sub reveal"><span class="hl">A straight answer on what&rsquo;s working, what isn&rsquo;t, and what to do on Monday.</span> I&rsquo;ll also help when your own head starts arguing with the plan, because it will (mine does too).</p>
+        
+        
+      </div>
+      <div class="hero-card pop">
+        <div class="lab tag" style="margin-bottom:14px">Join the waitlist</div>
+        <h2>Hear first when <i>doors reopen.</i></h2>
+        <p class="hero-card-sub">Season 2 doors reopen 1 February, and the waitlist hears first.</p>
+        <div class="hero-wl">
+        <form class="rp-form wl-form" id="wlHero" action="https://www.jessicapinili.com/forms/2149819170/form_submissions" method="post" accept-charset="UTF-8">
+          <input type="text" name="form_submission[name]" placeholder="Name" aria-label="Name" autocomplete="name" required>
+          <input type="email" name="form_submission[email]" placeholder="Email" aria-label="Email" autocomplete="email" required>
+          <input type="text" name="form_submission[custom_2]" placeholder="Instagram handle (optional)" aria-label="Instagram handle, optional" autocomplete="off">
+          <label class="wl-q">What&rsquo;s your biggest business priority for 2027?<div class="wl-sel"><select name="form_submission[custom_17]" aria-label="What's your biggest business priority for 2027?" required><option value="" disabled selected>Choose one</option><option value="More sales">More sales</option><option value="Content that converts">Content that converts</option><option value="Clearer positioning">Clearer positioning</option><option value="Mindset & capacity">Mindset &amp; capacity</option></select></div></label>
+          <button type="submit" class="btn btn-dark">Join the waitlist</button>
+        </form>
+        <a href="https://womanmasteryhq.com/chemistrycallquiz" target="_blank" rel="noopener" class="hero-cc">Or book a chemistry call</a>
         </div>
-        <p class="hero-join reveal">Join now and get access to Season 1 and Season 2, plus Season 1 pricing.</p>
       </div>
 
-      <div class="vsl pop">
-        <div class="vsl-frame vp" id="vidHero" data-vimeo="1245029069" data-title="WMHQ Membership rundown">
-            <div class="vp-media"></div>
-            <button class="vp-hit" type="button" aria-label="Play: WMHQ Membership rundown"><span class="vp-big"><svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span><span class="lab vp-lab">Watch the rundown</span></button>
-            <div class="vp-bar">
-              <span class="vp-prog"><i></i></span>
-              <button class="vp-pp" type="button" aria-label="Play"><svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg></button>
-              <div class="vp-sp" role="group" aria-label="Playback speed"><button type="button" data-r="1" aria-pressed="true">1x</button><button type="button" data-r="1.5" aria-pressed="false">1.5x</button><button type="button" data-r="2" aria-pressed="false">2x</button></div>
-            </div>
-          </div>
-      </div>
     </div>
 
   </div>
@@ -988,7 +1007,7 @@ footer{background:var(--oxblood);padding:46px 0 42px;text-align:center;color:rgb
       <div class="inc-dots" id="chgDots"></div>
       <button class="inc-nav chg-next" type="button" aria-label="Next testimonial"><svg viewBox="0 0 24 24"><polyline points="9 5 16 12 9 19"></polyline></svg></button>
     </div>
-    <div class="chg-cta"><a href="#price" class="btn btn-dark">Join WMHQ</a></div>
+    <div class="chg-cta"><a href="#waitlist" class="btn btn-dark">Join the waitlist</a></div>
   </div>
 </section>
 
@@ -1071,16 +1090,16 @@ footer{background:var(--oxblood);padding:46px 0 42px;text-align:center;color:rgb
       </div>
 
       <div class="sol-vid pop">
-        <div class="vsl-frame vp" id="vidFaq" data-vimeo="1245025341" data-title="Common questions about WMHQ, answered">
+        <div class="vsl-frame vp" id="vidFaq" data-vimeo="1245029069" data-title="WMHQ Membership rundown">
             <div class="vp-media"></div>
-            <button class="vp-hit" type="button" aria-label="Play: Common questions about WMHQ, answered"><span class="vp-big"><svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span><span class="lab vp-lab">Your common questions, answered</span></button>
+            <button class="vp-hit" type="button" aria-label="Play: WMHQ Membership rundown"><span class="vp-big"><svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span><span class="lab vp-lab">Watch the rundown</span></button>
             <div class="vp-bar">
               <span class="vp-prog"><i></i></span>
               <button class="vp-pp" type="button" aria-label="Play"><svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg></button>
               <div class="vp-sp" role="group" aria-label="Playback speed"><button type="button" data-r="1" aria-pressed="true">1x</button><button type="button" data-r="1.5" aria-pressed="false">1.5x</button><button type="button" data-r="2" aria-pressed="false">2x</button></div>
             </div>
           </div>
-        <a href="#price" class="btn btn-light">Join WMHQ</a>
+        <a href="#waitlist" class="btn btn-light">Join the waitlist</a>
       </div>
     </div>
   </div>
@@ -1130,7 +1149,7 @@ footer{background:var(--oxblood);padding:46px 0 42px;text-align:center;color:rgb
       </div>
     </div>
 
-    <div class="ask-cta"><a href="#price" class="btn btn-dark">Join WMHQ</a></div>
+    <div class="ask-cta"><a href="#waitlist" class="btn btn-dark">Join the waitlist</a></div>
   </div>
 </section>
 
@@ -1194,7 +1213,7 @@ footer{background:var(--oxblood);padding:46px 0 42px;text-align:center;color:rgb
         <p class="wk-note">Book your private session within your first 7&ndash;10 days. Joining before Christmas? Onboarding calls commence 11 January.</p>
       </div>
     </div>
-    <div class="wk-cta"><a href="#price" class="btn btn-dark">Join WMHQ</a></div>
+    <div class="wk-cta"><a href="#waitlist" class="btn btn-dark">Join the waitlist</a></div>
   </div>
 </section>
 
@@ -1238,7 +1257,7 @@ footer{background:var(--oxblood);padding:46px 0 42px;text-align:center;color:rgb
       <div class="inc-dots" id="incDots"></div>
       <button class="inc-nav inc-next" type="button" aria-label="Next"><svg viewBox="0 0 24 24"><polyline points="9 5 16 12 9 19"></polyline></svg></button>
     </div>
-    <div class="wk-cta"><a href="#price" class="btn btn-dark">Join WMHQ</a></div>
+    <div class="wk-cta"><a href="#waitlist" class="btn btn-dark">Join the waitlist</a></div>
   </div>
 </section>
 
@@ -1339,40 +1358,18 @@ footer{background:var(--oxblood);padding:46px 0 42px;text-align:center;color:rgb
   <div class="wrap">
     <h2 class="d reveal">The <i class="sweep">investment.</i></h2>
     <p class="price-sub">Private coaching expertise. Without the private coaching price tag.</p>
-    <p class="price-offer">Enrolment closes Wednesday 23 December, then it&rsquo;s waitlist only. Season 2 doors reopen 1 February, and the waitlist hears first. Join in February and you&rsquo;re locked at Season 1 pricing, $450/month. From 1 March, it&rsquo;s $550/month.</p>
-    <p class="price-lede">Join before doors close to secure access to both Season 1 and Season 2 at Season 1 pricing. Give yourself six months of expert feedback, better business decisions and ongoing support as you work towards your next revenue milestone.</p>
+    <p class="price-offer">Enrolment has closed. Season 2 doors reopen 1 February, and the waitlist hears first. Join in February and you&rsquo;re locked at Season 1 pricing, $450/month. From 1 March, it&rsquo;s $550/month.</p>
+    <p class="price-lede">Join the waitlist to hear first when doors reopen. Give yourself six months of expert feedback, better business decisions and ongoing support as you work towards your next revenue milestone.</p>
 
-    <div class="price-grid">
-      <div class="price-card dark pop lift">
-        <div class="k lab">Paid in full</div>
-        <p class="price-was"><s>$3,000</s>Season 2 price</p>
-        <div class="price-amt"><sup>$</sup>2,700<em>once, AUD</em></div>
-        <p class="price-terms">The full six months up front. One payment instead of six, then month to month.</p>
-        <div class="price-bonus"><span>Bonus</span><b>1x private 1:1 call, valued at $750</b>Use it at any point.</div>
-        <ul class="price-list">
-          <li>Everything in the monthly plan</li>
-          <li>One payment, nothing to think about</li>
-          <li>Same six month term</li>
-          <li>Same access from day one</li>
-          <li>Continues month to month after month six</li>
-        </ul>
-        <a href="https://buy.stripe.com/7sY00jbvRcsG3ElbX3gMw0Z" target="_blank" rel="noopener" class="btn btn-light">Pay in full</a>
-      </div>
-
-      <div class="price-card pop lift">
-        <div class="k lab">Monthly</div>
-        <p class="price-was"><s>$550</s>Season 2 price</p>
-        <div class="price-amt"><sup>$</sup>450<em>/mo AUD</em></div>
-        <p class="price-terms">6 months of access, then month to month. Cancel after your term with 30 days notice.</p>
-        <ul class="price-list">
-          <li>Everything in the membership</li>
-          <li>3 group coaching calls a month</li>
-          <li>Weekly personalised audits</li>
-          <li>Live hosted signature masterclass every month</li>
-          <li>Private onboarding call</li>
-        </ul>
-        <a href="https://buy.stripe.com/aFaeVd7fB64igr7bX3gMw10" target="_blank" rel="noopener" class="btn btn-dark">Join WMHQ</a>
-      </div>
+    <div class="wl-card wl-big pop" id="waitlist">
+      <div><div class="lab tag" style="margin-bottom:14px">Waitlist</div><h3>Hear first when <i>doors reopen.</i></h3><p>Season 2 opens 1 February. The waitlist hears first, and anyone who joins in February is locked at Season 1 pricing, $450/month.</p></div>
+      <form class="rp-form wl-form" id="wlPrice" action="https://www.jessicapinili.com/forms/2149819170/form_submissions" method="post" accept-charset="UTF-8">
+          <input type="text" name="form_submission[name]" placeholder="Name" aria-label="Name" autocomplete="name" required>
+          <input type="email" name="form_submission[email]" placeholder="Email" aria-label="Email" autocomplete="email" required>
+          <input type="text" name="form_submission[custom_2]" placeholder="Instagram handle (optional)" aria-label="Instagram handle, optional" autocomplete="off">
+          <label class="wl-q">What&rsquo;s your biggest business priority for 2027?<div class="wl-sel"><select name="form_submission[custom_17]" aria-label="What's your biggest business priority for 2027?" required><option value="" disabled selected>Choose one</option><option value="More sales">More sales</option><option value="Content that converts">Content that converts</option><option value="Clearer positioning">Clearer positioning</option><option value="Mindset & capacity">Mindset &amp; capacity</option></select></div></label>
+          <button type="submit" class="btn btn-dark">Join the waitlist</button>
+        </form>
     </div>
     <p class="price-note">Not sure yet? Book a free 20 minute chemistry call and I will tell you honestly.</p>
   </div>
